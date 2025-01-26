@@ -7,4 +7,4 @@ See also:
 - [[Removed Items]]
 - [[Recipe Changes]]
 - [[Weapon Changes]]
--[[Armor Changes]]
+- [[Armor Changes]]
